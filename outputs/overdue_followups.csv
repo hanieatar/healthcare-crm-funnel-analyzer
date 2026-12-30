@@ -1,0 +1,13 @@
+lead_id,created_at,source,service_interest,status,last_contact_at,next_follow_up_at,days_overdue
+L0218,2026-12-14,instagram,general_consultation,contacted,2026-12-17,2026-12-19,11
+L0040,2026-12-16,instagram,weight_management,qualified,2026-12-18,2026-12-20,10
+L0098,2026-12-14,instagram,nutrition_consultation,contacted,2026-12-18,2026-12-21,9
+L0107,2026-12-16,website,general_consultation,qualified,2026-12-21,2026-12-22,8
+L0205,2026-12-19,referral,weight_management,qualified,2026-12-22,2026-12-25,5
+L0037,2026-12-22,instagram,weight_management,new,2026-12-24,2026-12-26,4
+L0135,2026-12-20,instagram,diabetes_education,contacted,2026-12-23,2026-12-27,3
+L0204,2026-12-16,instagram,general_consultation,qualified,2026-12-22,2026-12-27,3
+L0087,2026-12-20,website,general_consultation,contacted,2026-12-24,2026-12-28,2
+L0228,2026-12-21,instagram,general_consultation,contacted,2026-12-24,2026-12-28,2
+L0028,2026-12-26,website,general_consultation,contacted,2026-12-26,2026-12-28,2
+L0069,2026-12-24,website,general_consultation,contacted,2026-12-27,2026-12-29,1
